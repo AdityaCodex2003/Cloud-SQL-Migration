@@ -1,0 +1,22 @@
+# Credentials and secrets
+*.env
+*.key
+*.pem
+connection-strings.txt
+credentials.json
+
+# Azure config with real subscription IDs
+azure-config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
+*.log
